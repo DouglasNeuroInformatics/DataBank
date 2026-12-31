@@ -25,7 +25,7 @@
     "@tanstack/react-router": "^1.167.5",
     "@tanstack/react-table": "^8.21.3",
     "@tanstack/zod-adapter": "^1.166.9",
-    "axios": "^1.13.5",
+    "axios": "^1.22.0",
     "http-status-codes": "^2.3.0",
     "immer": "^11.1.4",
     "jwt-decode": "^4.0.0",
